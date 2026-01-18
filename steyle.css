@@ -1,0 +1,47 @@
+body {
+    background: #2A5D5A;
+}
+
+.title {
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 64px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: white;
+
+
+    background: #311313;
+    width: 636px;
+    height: 116px;
+    padding-top: 24px;
+    margin: 0 auto;
+}
+
+.big {
+    width: 1000px;
+    height: 638px;
+    border: 10px solid #FF0606;
+    background: #000000;
+    margin: 50px auto;
+
+}
+
+.box {
+    width: 896px;
+    height: 259px;
+    background: #1FE8B7;
+    margin: 30px auto;
+}
+
+.p {
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 100%;
+    text-align: justify;
+    padding: 54px 40px;
+}
